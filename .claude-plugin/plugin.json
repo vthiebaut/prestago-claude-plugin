@@ -1,7 +1,7 @@
 {
   "name": "prestago",
   "displayName": "Prestago",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "description": "Planning, clients et heures Prestago pour les indépendants et les agences de services à domicile. En agence, gérez les interventions de votre équipe selon vos droits.",
   "author": {
     "name": "Prestago",
@@ -9,7 +9,6 @@
   },
   "homepage": "https://prestago-app.fr/assistants-ia/",
   "privacyPolicyUrl": "https://prestago-app.fr/vie-privee/",
-  "icon": ".claude-plugin/icon.png",
   "license": "LicenseRef-Prestago",
   "keywords": [
     "planning",
