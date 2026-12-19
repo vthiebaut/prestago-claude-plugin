@@ -13,6 +13,7 @@ Au premier usage de Prestago dans la conversation et après tout changement de c
 
 - Si `access.account_type` vaut `individual`, applique les règles du compte individuel. Utilise uniquement les outils sans préfixe `agency_` pour les opérations.
 - Si `access.account_type` vaut `agency`, applique les règles agence ci-dessous. Utilise uniquement les noms de `access.tools` et respecte les modules de `access.modules`.
+- Si `access.account_type` vaut `both`, les deux espaces sont accessibles dans la même connexion. Respecte `access.tools`. Utilise les outils individuels pour « mon planning », « mes rendez-vous » ou « mes heures », et les outils `agency_*` pour une équipe, une agence ou un intervenant. Ne réutilise jamais les identifiants d’un espace dans l’autre. Avant toute écriture, indique l’espace visé et demande une précision si la cible est ambiguë. Un refus ne justifie jamais de réessayer dans l’autre espace.
 - Si `access.write` vaut `false`, reste en lecture seule. Après `account_type_mismatch`, relis les droits et explique le changement de profil. Ne transfère jamais une opération sur un autre compte. Si le profil ne peut pas être vérifié, n’effectue aucune modification.
 
 ## Agence
