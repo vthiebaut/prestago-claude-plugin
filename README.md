@@ -2,15 +2,21 @@
 
 Prestago est l'application de planning des intervenants à domicile : aides à domicile, assistantes de vie, femmes de ménage, jardiniers, payés en CESU ou auto-entrepreneurs. Ce plugin connecte Claude à votre propre compte Prestago.
 
-## Ce que vous pouvez faire
+## Avec un compte agence
+
+Les propriétaires, administrateurs et planificateurs d’une agence abonnée peuvent afficher le planning par jour, semaine ou mois, filtrer par intervenant, gérer les clients, les besoins et les visites. Dans le formulaire de connexion, ouvrez **Accès pour un compte agence** pour choisir les modules autorisés. Les pointages, les trajets, la préfacturation et la gestion des utilisateurs nécessitent un accès distinct. Seuls les propriétaires et administrateurs peuvent inviter ou réactiver un utilisateur, sous réserve d’un poste disponible.
+
+## Avec un compte individuel
 
 - Consulter vos prochains rendez-vous, l'agenda de la semaine et vos heures planifiées.
 - Obtenir un bilan d'activité ou financier du mois ou de l'année.
 - Rechercher, créer, modifier ou désactiver une fiche client.
 - Créer un rendez-vous ponctuel ou récurrent, le déplacer, l'annuler, ou modifier une série.
 - Déclarer des congés et gérer vos indisponibilités.
-- Trouver un créneau libre.
-- Obtenir un PDF : facture client, planning du mois, récapitulatif des heures.
+- Trouver un créneau libre (Prestago Premium).
+- Obtenir un PDF : facture client, planning du mois, récapitulatif des heures (Prestago Premium).
+
+Le connecteur fonctionne avec un compte Prestago gratuit ; la recherche de créneaux, les PDF et le détail financier par client demandent un abonnement Premium.
 
 Chaque création, modification ou suppression est récapitulée puis confirmée avant d'être enregistrée.
 
@@ -36,4 +42,4 @@ Le plugin n'utilise qu'un serveur : `https://api.prestago-app.fr/mcp`, exploité
 
 ## Limites
 
-Les heures affichées sont des heures planifiées. Les montants sont calculés à partir des tarifs, pas des encaissements. Le changement de tarif d'un client, la sous-traitance, les déclarations CESU et le module Agence restent dans l'application Prestago. Service en français, pour la France.
+Les heures affichées sont des heures planifiées. Les montants sont calculés à partir des tarifs, pas des encaissements. La renégociation des tarifs individuels, la sous-traitance et les déclarations CESU restent dans l'application Prestago. Service en français, pour la France.

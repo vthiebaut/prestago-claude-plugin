@@ -1,8 +1,8 @@
 {
   "name": "prestago",
   "displayName": "Prestago",
-  "version": "1.0.0",
-  "description": "Planning, heures, clients et finances Prestago pour les intervenants à domicile (CESU, auto-entrepreneurs) : consulter et modifier son agenda, trouver un créneau, obtenir un bilan ou un PDF.",
+  "version": "1.1.0",
+  "description": "Planning, clients et heures Prestago pour les indépendants et les agences de services à domicile. En agence, gérez les interventions de votre équipe selon vos droits.",
   "author": {
     "name": "Prestago",
     "url": "https://prestago-app.fr"
@@ -13,6 +13,7 @@
   "license": "LicenseRef-Prestago",
   "keywords": [
     "planning",
+    "agence",
     "cesu",
     "aide à domicile",
     "rendez-vous",
